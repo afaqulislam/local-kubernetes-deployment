@@ -1,0 +1,97 @@
+# Patterns to ignore when building packages.
+# This supports shell glob matching, relative path matching, and
+# negation (prefixed with !). Only one pattern per line.
+
+# ============== OS FILES ==============
+.DS_Store
+
+# ============== COMMON VCS DIRS ==============
+.git/
+.gitignore
+.bzr/
+.bzrignore
+.hg/
+.hgignore
+.svn/
+
+# ============== ENVIRONMENT VARIABLES (CRITICAL) ==============
+.env
+.env.*
+*.env
+!.env.example
+
+# ============== IDE ==============
+.idea/
+.vscode/
+*.swp
+*.bak
+*.tmp
+*.orig
+*~
+.project
+.tmproj
+
+# ============== SECRETS AND KEYS (CRITICAL) ==============
+*.key
+*.pem
+*.crt
+*.cert
+*.p12
+*.jks
+*.keystore
+secrets/
+credentials.json
+id_rsa
+id_rsa.pub
+*.pfx
+*-secrets.yaml
+*-secrets.yml
+secrets.yaml
+secrets.yml
+
+# ============== LOGS ==============
+*.log
+
+# ============== TEMPORARY FILES ==============
+*.tmp
+*.temp
+*.bak
+*.backup
+*.lock
+
+# ============== TESTING ==============
+tests/
+test/
+*_test.go
+*_test.yaml
+*_test.yml
+
+# ============== DOCUMENTATION ==============
+README.md
+README.txt
+README
+CHANGELOG.md
+LICENSE
+
+# ============== DOCKER ==============
+Dockerfile
+.dockerignore
+docker-compose*.yml
+
+# ============== KUBERNETES CONFIGS ==============
+*.kubeconfig
+kube_config
+.kube/
+
+# ============== NODE / PYTHON ==============
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# ============== BUILD OUTPUTS ==============
+dist/
+build/
+.next/
+out/

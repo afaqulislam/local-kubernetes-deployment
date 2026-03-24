@@ -1,0 +1,90 @@
+# ===========================================
+# Root .dockerignore - Taskory Project
+# ===========================================
+
+# ============== GIT ==============
+.git/
+.gitignore
+.gitattributes
+
+# ============== ENVIRONMENT VARIABLES (CRITICAL) ==============
+.env
+.env.*
+*.env
+!.env.example
+
+# ============== DEPENDENCIES ==============
+node_modules/
+__pycache__/
+venv/
+.venv/
+env/
+
+# ============== BUILD OUTPUTS ==============
+.next/
+dist/
+build/
+out/
+*.egg-info/
+
+# ============== TESTING ==============
+coverage/
+.pytest_cache/
+.coverage
+.htmlcov/
+.nyc_output/
+
+# ============== IDE ==============
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ============== OS FILES ==============
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ============== LOGS ==============
+*.log
+logs/
+
+# ============== SECRETS AND KEYS (CRITICAL) ==============
+*.key
+*.pem
+*.crt
+*.cert
+secrets/
+credentials.json
+
+# ============== TEMPORARY FILES ==============
+*.tmp
+*.temp
+*.bak
+*.backup
+*.lock
+
+# ============== DOCUMENTATION ==============
+README.md
+*.md
+docs/
+specs/
+history/
+
+# ============== KUBERNETES / HELM ==============
+taskory-app/
+*.yaml
+*.yml
+!docker-compose.yml
+
+# ============== DOCKER ==============
+Dockerfile
+Dockerfile.*
+.dockerignore
+docker-compose*.yml
+.docker/

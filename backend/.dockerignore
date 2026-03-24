@@ -1,0 +1,140 @@
+# ===========================================
+# Backend .dockerignore - Taskory FastAPI
+# ===========================================
+
+# ============== GIT ==============
+.git
+.gitignore
+.gitattributes
+
+# ============== ENVIRONMENT VARIABLES (CRITICAL) ==============
+.env
+.env.*
+!.env.example
+*.env
+
+# ============== DEPENDENCIES ==============
+node_modules/
+venv/
+.venv/
+env/
+.ENV/
+pip/
+pip-tools/
+pipenv/
+poetry/
+.pyenv/
+
+# ============== BUILD OUTPUTS ==============
+dist/
+build/
+*.egg-info/
+*.egg
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# ============== TESTING ==============
+.pytest_cache/
+.coverage
+.htmlcov/
+.tox/
+.hypothesis/
+coverage/
+.cov/
+.nyc_output/
+*.cover
+coverage.xml
+nosetests.xml
+.pylintrc
+.mypy_cache/
+.pyre/
+.pytype/
+
+# ============== IDE ==============
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+
+# ============== LOGS ==============
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ============== OS FILES ==============
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ============== SECRETS AND KEYS (CRITICAL) ==============
+*.key
+*.pem
+*.crt
+*.cert
+*.p12
+*.jks
+*.keystore
+secrets/
+credentials.json
+id_rsa
+id_rsa.pub
+*.pfx
+*.pkcs12
+
+# ============== DATABASE ==============
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# ============== TEMPORARY FILES ==============
+*.tmp
+*.temp
+*.bak
+*.backup
+*.lock
+*.cache
+
+# ============== DOCKER ==============
+Dockerfile
+Dockerfile.*
+.dockerignore
+docker-compose*.yml
+.docker/
+
+# ============== DOCUMENTATION ==============
+README.md
+*.md
+docs/
+specs/
+history/
+
+# ============== KUBERNETES / HELM ==============
+*.kubeconfig
+helm-secrets/
+secrets.yaml
+secrets.yml
+
+# ============== MISC ==============
+*.md
+LICENSE
+Makefile
+requirements.txt
+pyproject.toml
+poetry.lock
+Pipfile
+Pipfile.lock

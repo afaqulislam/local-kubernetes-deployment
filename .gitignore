@@ -1,0 +1,202 @@
+# ===========================================
+# ROOT .gitignore - Taskory Project
+# ===========================================
+
+# ============== ENVIRONMENT VARIABLES (CRITICAL) ==============
+# Never commit secrets or credentials
+.env
+.env.local
+.env.dev
+.env.test
+.env.production
+.env.staging
+.env.backup
+.env.*.local
+*.env
+!.env.example
+
+# ============== DEPENDENCIES ==============
+# Node.js
+node_modules/
+.pnpm-store/
+.pnp/
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.ENV
+.ENV.db
+.venv.bak
+env.bak
+venv.bak
+.Pipfile
+.pipenv
+pip/
+pip-tools/
+pipenv/
+poetry/
+.pyenv/
+
+# ============== BUILD OUTPUTS ==============
+# Next.js
+.next/
+out/
+build/
+dist/
+*.tsbuildinfo
+
+# Python
+dist/
+build/
+develop-eggs/
+.installed.cfg
+*.egg-info/
+*.egg
+MANIFEST
+*.spec
+_site/
+
+# ============== TESTING ==============
+# Python
+.pytest_cache/
+.coverage
+.htmlcov/
+.tox/
+.hypothesis/
+coverage/
+.cov/
+.nyc_output/
+istanbul/
+*.cover
+coverage.xml
+nosetests.xml
+
+# Node.js
+coverage/
+.nyc_output/
+
+# ============== LOGS ==============
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+pnpm-debug.log*
+
+# ============== OS GENERATED FILES ==============
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+
+# ============== IDE ==============
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.swn
+.project
+.tmproj
+*.tmproj
+
+# ============== SECRETS AND KEYS (CRITICAL) ==============
+*.key
+*.pem
+*.crt
+*.cert
+*.p12
+*.jks
+*.keystore
+secrets/
+credentials.json
+id_rsa
+id_rsa.pub
+*.pfx
+*.pkcs12
+*.pkcs8
+
+# ============== DATABASE ==============
+*.sqlite
+*.sqlite3
+*.db
+*.fdb
+*.db-journal
+*.db-shm
+*.db-wal
+*.db3
+*.s3db
+
+# ============== TEMPORARY FILES ==============
+*.tmp
+*.temp
+*.bak
+*.backup
+*.lock
+*.lockb
+*.orig
+*.cache
+
+# ============== DEVELOPMENT ==============
+.pyre/
+.pytype/
+.mypy_cache/
+nbproject/
+site/
+docs/_build/
+*.ipynb_checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints
+.pylintrc
+.eslintrc.local
+.prettierrc.local
+
+# ============== VERCEL / NETLIFY ==============
+.vercel/
+.netlify/
+
+# ============== KUBERNETES / HELM ==============
+# Ignore local Kubernetes configs with secrets
+*.kubeconfig
+kube_config
+helm-secrets/
+secrets.yaml
+secrets.yml
+*-secrets.yaml
+*-secrets.yml
+
+# ============== DOCKER ==============
+docker-compose.override.yml
+.docker/
+
+# ============== HISTORY / PROMPTS (Optional - exclude if too large) ==============
+# Uncomment if you don't want to commit AI prompt history
+# history/prompts/
+
+# ============== CLAUDE CODE LOCAL SETTINGS ==============
+.claude/settings.local.json
+.claude/local/
+
+# ============== SPECIFY FRAMEWORK (Optional) ==============
+# Keep specs but ignore cache files
+.specify/.cache/
+.specify/tmp/
